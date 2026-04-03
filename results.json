@@ -1,0 +1,197 @@
+{
+  "v1_baseline": {
+    "Plan a 2-day first-time trip to Istanbul with a moderate bud": {
+      "destination": "Istanbul",
+      "query_type": "DestinationInfo",
+      "answer": "A 2-day trip to Istanbul offers a fantastic introduction to Turkish culture and history.  You’ll primarily be exploring the historic Sultanahmet area and the modern Beyoğlu district.  Expect a mix of vibrant markets, stunning mosques, and delicious Turkish cuisine. Budget-wise, expect to spend around $800-$1500 USD for a moderate trip, excluding flights.  Accommodation can range from hostels to comfortable guesthouses, and food costs are reasonable, especially if you eat at local eateries.",
+      "travel_tips": [
+        "Utilize the IstanbulKart for public transport – it's a cost-effective way to travel on trams, buses, and ferries.",
+        "Wear comfortable shoes – you’ll be doing a lot of walking!",
+        "Learn a few basic Turkish phrases – it's appreciated.",
+        "Be aware of scams – keep your belongings secure and be cautious in crowded areas."
+      ],
+      "source_titles": [
+        "Lonely Planet Turkey",
+        "Wikipedia - Istanbul"
+      ],
+      "grounded": false
+    },
+    "How can I get from Istanbul Airport to Sultanahmet?": {
+      "destination": "Sultanahmet",
+      "query_type": "Transport",
+      "answer": "There are several ways to get from Istanbul Airport (IST) to Sultanahmet:  \n\n1.  **Taxi:** This is the most direct and convenient option, costing around €25-€40.  \n2.  **Airport Express Train:** This is a faster option, taking about 15-20 minutes, costing around €18.\n3.  **Bus:** Several buses run from IST to Sultanahmet. The journey takes around 45-60 minutes, costing around €6-€8.\n4.  **Public Ferry:** A ferry crosses the Bosphorus, taking approximately 30-40 minutes, and is a very affordable option (€4-€6).",
+      "travel_tips": [
+        "Traffic can be heavy, so plan your travel time accordingly.",
+        "Book taxis in advance, especially during peak hours.",
+        "If taking the bus, check the schedule on the Istanbul Airport website or app."
+      ],
+      "source_titles": [
+        "Lonely Planet Turkey",
+        "Wikipedia - Istanbul Airport",
+        "Istanbul Airport Official Website",
+        "Istanbul Airport Transportation"
+      ],
+      "grounded": true
+    },
+    "What should I pack for Cairo this weekend?": {
+      "destination": "Cairo",
+      "query_type": "General",
+      "answer": "For a weekend in Cairo, pack light and comfortably! Temperatures will be warm (around 25-30°C / 77-86°F) during the day, so lightweight clothing is key. Don’t forget sunglasses, sunscreen, and a hat. A modest scarf is a good idea for visiting mosques.  Also, consider a small crossbody bag for security.",
+      "travel_tips": [
+        "Dress respectfully when visiting religious sites – shoulders and knees should be covered.",
+        "Stay hydrated – carry a water bottle.",
+        "Be aware of your surroundings – Cairo is a bustling city."
+      ],
+      "source_titles": [
+        "Lonely Planet Egypt",
+        "Wikipedia - Cairo",
+        "The Culture Trip - Cairo"
+      ],
+      "grounded": false
+    },
+    "Are museums in Paris open late on Tuesdays?": {
+      "destination": "Paris",
+      "query_type": "General",
+      "answer": "Yes, some museums in Paris offer extended evening hours on certain days, but schedules vary by museum. Many major museums such as the Louvre are actually closed on Tuesdays, while others may remain open later on different days like Wednesday or Friday. It is best to check the official website of the specific museum for the most accurate opening hours.",
+      "travel_tips": [
+        "Confirm opening times on the official museum website before visiting.",
+        "Consider visiting during late-night openings offered on certain weekdays.",
+        "Arrive earlier in the evening to avoid crowds during extended hours."
+      ],
+      "source_titles": [
+        "Lonely Planet France",
+        "Wikipedia - Museums in Paris"
+      ],
+      "grounded": false
+  }
+  },
+  "v2_grounded": {
+    "Plan a 2-day first-time trip to Istanbul with a moderate bud": {
+      "destination": "Istanbul",
+      "query_type": "DestinationInfo",
+      "answer": "A 2-day trip to Istanbul with a moderate budget could include exploring iconic landmarks like the Hagia Sophia and the Blue Mosque. Consider visiting the Grand Bazaar for shopping and experiencing Turkish culture. Budget-friendly options include using public transportation and eating at local restaurants.",
+      "travel_tips": [
+        "Utilize IstanbulKart for cost-effective public transport.",
+        "Eat at local restaurants and markets to save money.",
+        "Visit the Grand Bazaar for souvenir shopping."
+      ],
+      "source_titles": [
+        "2026 Best of Istanbul in 1 Day (with Reviews)",
+        "THE 15 BEST Istanbul Cultural Tours (with Prices) - Tripadvisor"
+      ],
+      "grounded": true
+    },
+    "How can I get from Istanbul Airport to Sultanahmet?": {
+      "destination": "Sultanahmet",
+      "query_type": "Transport",
+      "answer": "You can get from Istanbul Airport to Sultanahmet by taking the Havaist bus. The bus takes about 1 hour and 30 minutes and costs $3–8. The bus departs hourly.",
+      "travel_tips": [
+        "The Havaist bus is the easiest way to travel.",
+        "The journey takes approximately 1 hour and 30 minutes."
+      ],
+      "source_titles": [
+        "HAVAİST-11",
+        "onenationtravel.com"
+      ],
+      "grounded": true
+    },
+    "What should I pack for Cairo this weekend?": {
+      "destination": "Cairo",
+      "query_type": "General",
+      "answer": "For Cairo this weekend, pack light clothing suitable for warm weather – think breathable fabrics like cotton and linen.  Bring comfortable walking shoes as you’ll be doing a lot of exploring.  A hat and sunglasses are also recommended to protect yourself from the sun. A light scarf or shawl can be useful for cooler evenings.",
+      "travel_tips": [
+        "Check the weather forecast before you go.",
+        "Dress modestly when visiting religious sites.",
+        "Be prepared for heat, especially during the afternoon."
+      ],
+      "source_titles": [
+        "What to Pack for Egypt | Seasonal Packing Guide 2026",
+        "Ultimate Cairo Packing List: What To Pack In 2026",
+        "What to Pack for Egypt: The Ultimate Packing List | Stay Wild..."
+      ],
+      "grounded": true
+    },
+    "Are museums in Paris open late on Tuesdays?": {
+      "destination": "Paris",
+      "query_type": "General",
+      "answer": "Yes, the Paris Museum Pass allows access to 50+ museums and monuments. The National Maritime Museum is currently accessible with the pass.",
+      "travel_tips": [
+        "Check the official website for the most up-to-date opening hours."
+      ],
+      "source_titles": [
+        "Latenight openingsinParis>>",
+        "MuseumsinParis",
+        "PARISMUSEUMPASS |Officialwebsite"
+      ],
+      "grounded": true
+    }
+  },
+  "task3_rag": {
+    "Plan a 2-day first-time trip to Istanbul with a moderate bud": {
+      "destination": "Istanbul",
+      "query_type": "DestinationInfo",
+      "answer": "A 2-day trip to Istanbul is ideal for a first-time visitor, allowing you to experience key landmarks, markets, and a Bosphorus cruise comfortably. Three days are recommended for exploring major attractions and enjoying a pleasant visit. Based on the provided information, a comfortable budget-friendly trip would be around $750 - $1500 USD, with costs varying based on accommodation and activities.",
+      "travel_tips": [
+        "Consider visiting during the shoulder seasons (spring or autumn) for fewer crowds and pleasant weather.",
+        "Book flights and accommodation in advance, especially during peak season.",
+        "Utilize public transportation like trams and buses to save money.",
+        "Take advantage of free attractions like the Istanbul Museum and parks.",
+        "Try local cuisine – Turkish food is delicious and affordable!"
+      ],
+      "source_titles": [
+        "Magnificent Travel",
+        "Travelfika",
+        "Viator"
+      ],
+      "grounded": false
+    },
+    "How can I get from Istanbul Airport to Sultanahmet?": {
+      "destination": "Sultanahmet",
+      "query_type": "DestinationInfo",
+      "answer": "You can get from Istanbul Airport (IST) to Sultanahmet by taking a taxi, a bus, or using the Istanbul Airport Shuttle. Taxis are the most direct option, but they are more expensive. Buses are a more affordable option and run frequently. The Istanbul Airport Shuttle is a convenient option, connecting you to Sultanahmet via the Airport Express Train. A bus route is available.  The Istanbul Airport Shuttle is available as a private transfer.",
+      "travel_tips": [
+        "Taxis are readily available at the airport.",
+        "Buses are a cost-effective option.",
+        "The Istanbul Airport Shuttle is a convenient option.",
+        "Check the Istanbul Airport Shuttle website for schedules and pricing."
+      ],
+      "source_titles": [
+        "Istanbul Airport Transfers & Shuttles",
+        "Istanbul Airport to Sultanahmet - Travel safely in Istanbul",
+        "How to Get From IST Airport to Sultanahmet: All 5 Ways ...",
+        "Istanbul Airport Shuttle"
+      ],
+      "grounded": true
+    },
+    "What should I pack for Cairo this weekend?": {
+      "destination": "Cairo",
+      "query_type": "DestinationInfo",
+      "answer": "For this weekend in Cairo, pack light clothing suitable for warm weather.  You'll likely need comfortable walking shoes for exploring the city. Also, consider a hat and sunscreen, as the sun can be intense.  Don't forget a reusable water bottle.",
+      "travel_tips": [
+        "Be mindful of dress code, especially when visiting religious sites.",
+        "Utilize the metro for efficient transportation.",
+        "Learn a few basic Arabic phrases – it’s appreciated."
+      ],
+      "source_titles": [
+        "Wikivoyage",
+        "Grazielle Camilleri"
+      ],
+      "grounded": true
+    },
+    "Are museums in Paris open late on Tuesdays?": {
+      "destination": "Paris",
+      "query_type": "DestinationInfo",
+      "answer": "Yes, many Parisian museums are open late on Tuesdays.",
+      "travel_tips": [
+        "Check the specific museum's website for the most up-to-date opening times.",
+        "Tuesday is a common day for late-night museum visits."
+      ],
+      "source_titles": [
+        "Familinparis.fr",
+        "Paris Museum Guide",
+        "TravelPander.com"
+      ],
+      "grounded": true
+    }
+  }
+}

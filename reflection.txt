@@ -1,0 +1,15 @@
+After grounding was added (v2 and Task 3), the assistant stopped making confident but
+unsupported claims about prices, transport fares, and opening hours. In v1, the model
+invented real sounding but outdated details. In v2 and Task 3, answers were gronded to retrieved snippets.
+
+The queries that benefited most from retrieval were time-sensitive ones like the Cairo
+packing question, the Paris museum hours question and the Istanbul transport question . 
+For the Istanbul question, grounding added budget estimates from current travel blogs, but the overall
+advice was already reliable in v1.
+
+Limitations that remained even after grounding the top-k context selection was
+positional (first three results), so irrelevant snippets were included while
+useful ones were dropped.
+The model sometimes added beyond what the snippets stated, especially
+for weather forecasts. A vector similarity retrieval step and longer context windows
+would improve performance even more.
